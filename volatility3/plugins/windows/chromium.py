@@ -1,5 +1,3 @@
-# This file is licensed under the Volatility Software License 1.0
-# which is available at https://www.volatilityfoundation.org/license/vsl-v1.0
 # Donated under Volatility Foundation, Inc. Individual Contributor Licensing Agreement
 """Chromium browser session artefacts from memory (``windows.chromium.*``).
 

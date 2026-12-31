@@ -1,5 +1,3 @@
-# This file is licensed under the Volatility Software License 1.0
-# which is available at https://www.volatilityfoundation.org/license/vsl-v1.0
 # Donated under Volatility Foundation, Inc. Individual Contributor Licensing Agreement
 """V8 JavaScript heap forensics for Linux memory images (``linux.v8heap.*``).
 
