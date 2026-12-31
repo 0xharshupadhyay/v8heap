@@ -158,4 +158,4 @@ Harsh Upadhyay, Parag Rughani and Irfan Ahmed
 
 ## License
 
-[Volatility Software License 1.0](LICENSE.txt)
+[Volatility Software License 1.0](https://www.volatilityfoundation.org/license/vsl-v1.0)
